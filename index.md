@@ -22,6 +22,9 @@ Puedes consultar los [próximos eventos en Meetup](https://www.meetup.com/es-ES/
 
 ¿Quieres involucrarte en la comunidad? Contáctanos en Meetup, escríbenos a [devopszaragoza@rootnode.es](mailto:devopszaragoza@rootnode.es) o habla con nosotros en uno de los eventos.
 
+### Código de conducta
+Puedes consultar aquí nuestro [código de conducta](/code_of_conduct).
+
 
 <div class="devops-date">
 DevOps Zaragoza 2018 - {{ site.time | date: '%Y' }}
