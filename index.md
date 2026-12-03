@@ -20,7 +20,10 @@ Puedes consultar los [próximos eventos en Meetup](https://www.meetup.com/es-ES/
 
 ¿Quieres unirte a nuestros [patrocinadores](/patrocinadores)?. Contáctanos en Meetup.
 
-¿Quieres involucrarte en la comunidad? Contáctanos en Meetup o en uno de los eventos.
+¿Quieres involucrarte en la comunidad? Contáctanos en Meetup, escríbenos a [devopszaragoza@rootnode.es](mailto:devopszaragoza@rootnode.es) o habla con nosotros en uno de los eventos.
+
+### Código de conducta
+Puedes consultar aquí nuestro [código de conducta](/code_of_conduct).
 
 
 <div class="devops-date">
